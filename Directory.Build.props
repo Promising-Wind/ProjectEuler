@@ -1,0 +1,10 @@
+<Project>
+	<PropertyGroup>
+		<ForceImportAfterCppProps>$(MSBuildThisFileDirectory)Euler.props</ForceImportAfterCppProps>
+	</PropertyGroup>
+	<ItemDefinitionGroup>
+		<ClCompile>
+			<AdditionalIncludeDirectories>$(MSBuildThisFileDirectory)Shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+		</ClCompile>
+	</ItemDefinitionGroup>
+</Project>

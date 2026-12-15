@@ -1,0 +1,13 @@
+<Project>
+	<ItemDefinitionGroup>
+		<ClCompile>
+			<OpenMPSupport>true</OpenMPSupport>
+		</ClCompile>
+	</ItemDefinitionGroup>
+
+	<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+		<ClCompile>
+			<AdditionalOptions>/arch:AVX2 %(AdditionalOptions)</AdditionalOptions>
+		</ClCompile>
+	</ItemDefinitionGroup>
+</Project>
