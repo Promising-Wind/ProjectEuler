@@ -1,15 +1,15 @@
 #pragma once
 
 #include <algorithm>
-#include <cstddef>
 #include <string>
-#include <vector>
 
-// ============================================================================
+using namespace std;
+
+// ============================================================
 // Number theory
-// ============================================================================
+// ============================================================
 
-// True when n has exactly two positive divisors.
+// Returns true if n has exactly two positive divisors.
 inline bool is_prime(long long n) {
 	if (n < 2) {
 		return false;
@@ -26,6 +26,8 @@ inline bool is_prime(long long n) {
 }
 
 inline long long gcd(long long a, long long b) {
+	if (a < 0) a = -a;
+	if (b < 0) b = -b;
 	while (b != 0) {
 		long long remainder = a % b;
 		a = b;
@@ -38,95 +40,103 @@ inline long long lcm(long long a, long long b) {
 	if (a == 0 || b == 0) {
 		return 0;
 	}
-	return (a / gcd(a, b)) * b;
+	if (a < 0) a = -a;
+	if (b < 0) b = -b;
+	return a / gcd(a, b) * b;
 }
 
-// Number of positive divisors of n (0 for n <= 0).
+// Number of positive divisors of n.
 inline int number_of_divisors(long long n) {
 	if (n <= 0) {
 		return 0;
 	}
 	int count = 0;
-	for (long long d = 1; d <= n / d; ++d) {
+	for (long long d = 1; d <= n / d; d++) {
 		if (n % d == 0) {
-			count += (d == n / d) ? 1 : 2;
+			count++;
+			if (d != n / d) {
+				count++;
+			}
 		}
 	}
 	return count;
 }
 
-// Sum of positive divisors of n that are strictly less than n.
+// Sum of the positive divisors of n that are smaller than n.
 inline int sum_of_proper_divisors(int n) {
 	if (n <= 1) {
 		return 0;
 	}
 	long long sum = 1;
-	for (int d = 2; 1LL * d * d <= n; ++d) {
+	for (int d = 2; 1LL * d * d <= n; d++) {
 		if (n % d == 0) {
 			sum += d;
-			int other = n / d;
-			if (other != d) {
-				sum += other;
+			if (d != n / d) {
+				sum += n / d;
 			}
 		}
 	}
-	return static_cast<int>(sum);
+	return (int)sum;
 }
 
-// ============================================================================
+// ============================================================
 // Digits and palindromes
-// ============================================================================
+// ============================================================
 
-// Number of decimal digits in n; zero has one digit, signs are ignored.
+// Number of decimal digits in n (zero has one digit).
 inline int number_of_digits(long long n) {
-	if (n == 0) {
-		return 1;
+	string text = to_string(n);
+	if (n < 0) {
+		return (int)text.length() - 1;
 	}
-	unsigned long long magnitude = n < 0
-		? 0ULL - static_cast<unsigned long long>(n)
-		: static_cast<unsigned long long>(n);
-	int digits = 0;
-	while (magnitude > 0) {
-		magnitude /= 10;
-		++digits;
-	}
-	return digits;
+	return (int)text.length();
 }
 
-// Empty strings and single characters are palindromes.
-inline bool is_palindrome(const std::string& s) {
-	return std::equal(s.begin(), s.begin() + s.size() / 2, s.rbegin());
+// A string is a palindrome if it reads the same in both directions.
+inline bool is_palindrome(const string& s) {
+	int left = 0;
+	int right = (int)s.length() - 1;
+	while (left < right) {
+		if (s[left] != s[right]) {
+			return false;
+		}
+		left++;
+		right--;
+	}
+	return true;
 }
 
 inline bool is_palindrome(long long n) {
-	return is_palindrome(std::to_string(n));
+	return is_palindrome(to_string(n));
 }
 
-// Sum the decimal digits in a string; all non-digit characters are ignored.
-inline int digit_sum(const std::string& s) {
+// Adds all decimal digits in a string. Other characters are ignored.
+inline int digit_sum(const string& s) {
 	int sum = 0;
-	for (char ch : s) {
-		if (ch >= '0' && ch <= '9') {
-			sum += ch - '0';
+	for (int i = 0; i < (int)s.length(); i++) {
+		if (s[i] >= '0' && s[i] <= '9') {
+			sum += s[i] - '0';
 		}
 	}
 	return sum;
 }
 
-// Sum the decimal digits of an integer (the sign is ignored).
 inline int digit_sum(long long n) {
-	return digit_sum(std::to_string(n));
+	return digit_sum(to_string(n));
 }
 
+// True if a, b and c together use the digits 1 to 9 exactly once.
 inline bool is_pandigital(int a, int b, int c) {
-	std::string combined = std::to_string(a) + std::to_string(b) + std::to_string(c);
+	string combined = to_string(a) + to_string(b) + to_string(c);
 	if (combined.length() != 9) {
 		return false;
 	}
 	int mask = 0;
-	for (char ch : combined) {
-		int digit = ch - '0';
-		if (digit == 0) return false;
+	for (int i = 0; i < 9; i++) {
+		int digit = combined[i] - '0';
+		if (digit == 0) {
+			return false;
+		}
 		if ((mask & (1 << digit)) != 0) {
 			return false;
 		}
@@ -135,111 +145,116 @@ inline bool is_pandigital(int a, int b, int c) {
 	return mask == 1022;
 }
 
-// ============================================================================
+// ============================================================
 // Base conversion
-// ============================================================================
+// ============================================================
 
-// Binary representation of n ("0" for zero; negatives get a leading '-').
-inline std::string to_binary(int n) {
-	if (n == 0) {
+// Returns the binary representation of n as a string.
+inline string to_binary(int n) {
+	long long value = n;
+	if (value == 0) {
 		return "0";
 	}
-	bool negative = n < 0;
-	unsigned int value = negative
-		? 0u - static_cast<unsigned int>(n)
-		: static_cast<unsigned int>(n);
-	std::string bits;
+	bool negative = value < 0;
+	if (negative) {
+		value = -value;
+	}
+	string bits = "";
 	while (value > 0) {
-		bits.push_back(static_cast<char>('0' + (value & 1u)));
-		value >>= 1;
+		bits = char('0' + value % 2) + bits;
+		value = value / 2;
 	}
 	if (negative) {
-		bits.push_back('-');
+		bits = "-" + bits;
 	}
-	std::reverse(bits.begin(), bits.end());
 	return bits;
 }
 
-// ============================================================================
-// Large non-negative integer arithmetic (decimal strings)
-// ============================================================================
+// ============================================================
+// Large non-negative integers stored as decimal strings
+// ============================================================
 
-// Adds two decimal strings. Blank strings count as zero, leading zeros are
-// ignored, and the result is canonical ("0", never empty or padded).
-inline std::string large_addition(const std::string& a, const std::string& b) {
-	std::size_t i = a.size();
-	std::size_t j = b.size();
+// Keeps only the decimal digits from a string.
+inline string keep_digits(const string& s) {
+	string result = "";
+	for (int i = 0; i < (int)s.length(); i++) {
+		if (s[i] >= '0' && s[i] <= '9') {
+			result += s[i];
+		}
+	}
+	return result;
+}
+
+// Removes leading zeros. An empty or all-zero string becomes "0".
+inline string strip_leading_zeros(const string& s) {
+	if (s.empty()) {
+		return "0";
+	}
+	int first = 0;
+	while (first < (int)s.length() - 1 && s[first] == '0') {
+		first++;
+	}
+	return s.substr(first);
+}
+
+// Adds two decimal strings.
+inline string large_addition(const string& a, const string& b) {
+	string x = keep_digits(a);
+	string y = keep_digits(b);
+	int i = (int)x.length() - 1;
+	int j = (int)y.length() - 1;
 	int carry = 0;
-	std::string result;
-	result.reserve(std::max(a.size(), b.size()) + 1);
-	while (i > 0 || j > 0 || carry != 0) {
+	string result = "";
+	while (i >= 0 || j >= 0 || carry > 0) {
 		int sum = carry;
-		if (i > 0) {
-			char ch = a[--i];
-			if (ch >= '0' && ch <= '9') {
-				sum += ch - '0';
-			}
+		if (i >= 0) {
+			sum += x[i] - '0';
+			i--;
 		}
-		if (j > 0) {
-			char ch = b[--j];
-			if (ch >= '0' && ch <= '9') {
-				sum += ch - '0';
-			}
+		if (j >= 0) {
+			sum += y[j] - '0';
+			j--;
 		}
-		result.push_back(static_cast<char>('0' + sum % 10));
+		result += char('0' + sum % 10);
 		carry = sum / 10;
 	}
-	while (result.size() > 1 && result.back() == '0') {
+	while (result.length() > 1 && result[result.length() - 1] == '0') {
 		result.pop_back();
 	}
 	if (result.empty()) {
 		return "0";
 	}
-	std::reverse(result.begin(), result.end());
+	reverse(result.begin(), result.end());
 	return result;
 }
 
-// Multiplies two decimal strings using schoolbook multiplication on digit
-// arrays. Blank strings count as zero, leading zeros are ignored, and the
-// result is canonical ("0", never empty or padded).
-inline std::string large_multiplication(const std::string& a, const std::string& b) {
-	std::string x;
-	std::string y;
-	for (char ch : a) {
-		if (ch >= '0' && ch <= '9') x.push_back(ch);
-	}
-	for (char ch : b) {
-		if (ch >= '0' && ch <= '9') y.push_back(ch);
-	}
-	auto strip_leading_zeros = [](std::string& value) {
-		std::size_t first = value.find_first_not_of('0');
-		value = (first == std::string::npos) ? std::string() : value.substr(first);
-	};
-	strip_leading_zeros(x);
-	strip_leading_zeros(y);
-	if (x.empty() || y.empty()) {
+// Multiplies two decimal strings using schoolbook multiplication.
+inline string large_multiplication(const string& a, const string& b) {
+	string x = strip_leading_zeros(keep_digits(a));
+	string y = strip_leading_zeros(keep_digits(b));
+	if (x == "0" || y == "0") {
 		return "0";
 	}
-	std::vector<long long> digits(x.size() + y.size(), 0);
-	for (std::size_t i = x.size(); i-- > 0;) {
-		for (std::size_t j = y.size(); j-- > 0;) {
-			digits[i + j + 1] += static_cast<long long>(x[i] - '0') * (y[j] - '0');
+	int n = (int)x.length();
+	int m = (int)y.length();
+	string result(n + m, '0');
+	for (int i = n - 1; i >= 0; i--) {
+		int carry = 0;
+		for (int j = m - 1; j >= 0; j--) {
+			int position = i + j + 1;
+			int sum = (result[position] - '0') + (x[i] - '0') * (y[j] - '0') + carry;
+			result[position] = char('0' + sum % 10);
+			carry = sum / 10;
+		}
+		int position = i;
+		while (carry > 0) {
+			int sum = (result[position] - '0') + carry;
+			result[position] = char('0' + sum % 10);
+			carry = sum / 10;
+			position--;
 		}
 	}
-	for (std::size_t k = digits.size(); k-- > 1;) {
-		digits[k - 1] += digits[k] / 10;
-		digits[k] %= 10;
-	}
-	std::size_t first = 0;
-	while (first + 1 < digits.size() && digits[first] == 0) {
-		++first;
-	}
-	std::string result;
-	result.reserve(digits.size() - first);
-	for (std::size_t k = first; k < digits.size(); ++k) {
-		result.push_back(static_cast<char>('0' + digits[k]));
-	}
-	return result;
+	return strip_leading_zeros(result);
 }
 
 /*
@@ -249,8 +264,9 @@ HOW TO FIX LNK1168 USING POWERSHELL
 2. Open Windows PowerShell.
 3. Copy and execute the following commands:
 
-$n = Read-Host "Enter Project Euler problem number"
-$exe = "$env:USERPROFILE\source\repos\ProjectEuler\x64\Debug\Problem $n.exe"
+$n = [int](Read-Host "Enter Project Euler problem number")
+$name = 'Problem {0:D3}' -f $n
+$exe = "$env:USERPROFILE\source\repos\ProjectEuler\x64\Debug\$name.exe"
 Remove-Item -LiteralPath $exe -Force
 Test-Path $exe
 

@@ -4,46 +4,46 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="CPU Test/CPU Test.vcxproj" Id="871034e3-82d2-4ff3-a742-fae539704ba4" />
-  <Project Path="Problem 1/Problem 1.vcxproj" Id="01799503-4bc1-4bd8-b879-38a636e981a3" />
-  <Project Path="Problem 10/Problem 10.vcxproj" Id="c0690b22-a616-4b6d-9410-30ae7478fbfe" />
-  <Project Path="Problem 11/Problem 11.vcxproj" Id="4d90ee36-9899-4e4b-bc31-e5e145fff937" />
-  <Project Path="Problem 12/Problem 12.vcxproj" Id="c3592a14-4188-41da-8cf8-af9a1156de46" />
-  <Project Path="Problem 13/Problem 13.vcxproj" Id="abcf3dc9-6693-4113-9527-b505d569fa4b" />
-  <Project Path="Problem 14/Problem 14.vcxproj" Id="b87851a7-1ef5-4266-a3c2-724cd2800f50" />
-  <Project Path="Problem 15/Problem 15.vcxproj" Id="136d2662-01ea-47ce-abba-205060611a23" DisplayName="Problem 15 by DeepSeek-V4.1-Flash-1214 Max" />
-  <Project Path="Problem 16/Problem 16.vcxproj" Id="beedbda0-9c5a-47c6-a947-f74cd6ac7240" />
-  <Project Path="Problem 17/Problem 17.vcxproj" Id="14aedb78-5e60-4a13-ae9c-a8e284e77a96" />
-  <Project Path="Problem 18/Problem 18.vcxproj" Id="494a4e2a-1b2e-454a-ac21-c3f7246caa89" />
-  <Project Path="Problem 19/Problem 19.vcxproj" Id="ccfa02ad-ea73-4a13-9a21-ed4f1636d935" />
-  <Project Path="Problem 2/Problem 2.vcxproj" Id="d0309989-119b-4967-a6e6-7d058c378f48" />
-  <Project Path="Problem 20/Problem 20.vcxproj" Id="f08af898-5744-4b97-a855-d62798278158" />
-  <Project Path="Problem 21/Problem 21.vcxproj" Id="ca1c8166-1c0c-460d-bf0f-e15af3bbc065" />
-  <Project Path="Problem 22/Problem 22.vcxproj" Id="bed137d3-c4b8-4002-9121-ed31a5fbf96a" />
-  <Project Path="Problem 23/Problem 23.vcxproj" Id="6678f47e-a9d3-4a4d-a786-f4d7eeb57b79" />
-  <Project Path="Problem 24/Problem 24.vcxproj" Id="77a97fa5-f42c-4953-8079-494ca61d9385" />
-  <Project Path="Problem 25/Problem 25.vcxproj" Id="2e353114-bdd1-4f66-8777-ba2427586ae1" />
-  <Project Path="Problem 27/Problem 27.vcxproj" Id="b7b95220-f063-4a41-85aa-16d5b36fcee5" />
-  <Project Path="Problem 28/Problem 28.vcxproj" Id="d8260f46-8263-4e18-b329-23dfcb67754f" />
-  <Project Path="Problem 3/Problem 3.vcxproj" Id="ff37cc33-5600-400f-93f0-7d3a0a845366" />
-  <Project Path="Problem 30/Problem 30.vcxproj" Id="3c7912de-76ef-4f9a-b68e-304113330f80" />
-  <Project Path="Problem 31/Problem 31.vcxproj" Id="9d3f67be-ed07-4c53-8408-c49c0d50d8fd" />
-  <Project Path="Problem 32/Problem 32.vcxproj" Id="77e36b35-3ec2-44fb-9638-7ea577379e62" />
-  <Project Path="Problem 33/Problem 33.vcxproj" Id="a87b6588-00c6-4730-8f74-5517ef8a2d8e" />
-  <Project Path="Problem 34/Problem 34.vcxproj" Id="47d9d370-eff9-4482-913f-93eb170bf194" DisplayName="Problem 34 by DeepSeek-V4.1-Flash-1214 Max" />
-  <Project Path="Problem 35/Problem 35.vcxproj" Id="ab95ffb9-c766-4a2a-8ad7-624f52e1b179" />
-  <Project Path="Problem 36/Problem 36.vcxproj" Id="a857bad6-9b1e-46aa-8a7b-52fd1f9138eb" />
-  <Project Path="Problem 37/Problem 37.vcxproj" Id="d442d584-4b48-415b-b331-00a39fe4df45" />
-  <Project Path="Problem 4/Problem 4.vcxproj" Id="03a855ec-9fb2-43b9-bd4a-7dc898bbbbb8" />
-  <Project Path="Problem 40/Problem 40.vcxproj" Id="0ab49f83-54e3-4d65-9b37-67171d3f2f5b" />
-  <Project Path="Problem 42/Problem 42.vcxproj" Id="cc8d0e64-1daf-455c-8c39-80684c920276" />
-  <Project Path="Problem 45/Problem 45.vcxproj" Id="afd6d3f9-ea3e-4842-8c54-bdc0ce40892f" />
-  <Project Path="Problem 48/Problem 48.vcxproj" Id="ad6b0a50-7e6d-4116-bba7-e75170829e7f" />
-  <Project Path="Problem 5/Problem 5.vcxproj" Id="65981f01-0373-4917-a500-c1573fbb5d62" />
-  <Project Path="Problem 50/Problem 50.vcxproj" Id="d8f541cb-72f0-46b3-9494-5d702f57592d" />
-  <Project Path="Problem 52/Problem 52.vcxproj" Id="46454eb4-c695-4bb1-9526-cf89a3355df4" />
-  <Project Path="Problem 53/Problem 53.vcxproj" Id="5e91d6ca-5b8c-467f-9a80-5080b26f8ae8" />
-  <Project Path="Problem 6/Problem 6.vcxproj" Id="015f1c15-42a2-4c81-8463-270c83726c05" />
-  <Project Path="Problem 7/Problem 7.vcxproj" Id="93cb0180-61dc-4c86-b922-ab0b2d1e2ab3" />
-  <Project Path="Problem 8/Problem 8.vcxproj" Id="8399812c-a1f7-44c1-b837-f33dc1a8d2cd" />
-  <Project Path="Problem 9/Problem 9.vcxproj" Id="c43b6b11-e5b4-4aa1-bf3c-342e9ca71c10" />
+  <Project Path="Problem 001/Problem 001.vcxproj" Id="01799503-4bc1-4bd8-b879-38a636e981a3" />
+  <Project Path="Problem 002/Problem 002.vcxproj" Id="d0309989-119b-4967-a6e6-7d058c378f48" />
+  <Project Path="Problem 003/Problem 003.vcxproj" Id="ff37cc33-5600-400f-93f0-7d3a0a845366" />
+  <Project Path="Problem 004/Problem 004.vcxproj" Id="03a855ec-9fb2-43b9-bd4a-7dc898bbbbb8" />
+  <Project Path="Problem 005/Problem 005.vcxproj" Id="65981f01-0373-4917-a500-c1573fbb5d62" />
+  <Project Path="Problem 006/Problem 006.vcxproj" Id="015f1c15-42a2-4c81-8463-270c83726c05" />
+  <Project Path="Problem 007/Problem 007.vcxproj" Id="93cb0180-61dc-4c86-b922-ab0b2d1e2ab3" />
+  <Project Path="Problem 008/Problem 008.vcxproj" Id="8399812c-a1f7-44c1-b837-f33dc1a8d2cd" />
+  <Project Path="Problem 009/Problem 009.vcxproj" Id="c43b6b11-e5b4-4aa1-bf3c-342e9ca71c10" />
+  <Project Path="Problem 010/Problem 010.vcxproj" Id="c0690b22-a616-4b6d-9410-30ae7478fbfe" />
+  <Project Path="Problem 011/Problem 011.vcxproj" Id="4d90ee36-9899-4e4b-bc31-e5e145fff937" />
+  <Project Path="Problem 012/Problem 012.vcxproj" Id="c3592a14-4188-41da-8cf8-af9a1156de46" />
+  <Project Path="Problem 013/Problem 013.vcxproj" Id="abcf3dc9-6693-4113-9527-b505d569fa4b" />
+  <Project Path="Problem 014/Problem 014.vcxproj" Id="b87851a7-1ef5-4266-a3c2-724cd2800f50" />
+  <Project Path="Problem 015/Problem 015.vcxproj" Id="136d2662-01ea-47ce-abba-205060611a23" DisplayName="Problem 015 by DeepSeek-V4.1-Flash-1214 Max" />
+  <Project Path="Problem 016/Problem 016.vcxproj" Id="beedbda0-9c5a-47c6-a947-f74cd6ac7240" />
+  <Project Path="Problem 017/Problem 017.vcxproj" Id="14aedb78-5e60-4a13-ae9c-a8e284e77a96" />
+  <Project Path="Problem 018/Problem 018.vcxproj" Id="494a4e2a-1b2e-454a-ac21-c3f7246caa89" />
+  <Project Path="Problem 019/Problem 019.vcxproj" Id="ccfa02ad-ea73-4a13-9a21-ed4f1636d935" />
+  <Project Path="Problem 020/Problem 020.vcxproj" Id="f08af898-5744-4b97-a855-d62798278158" />
+  <Project Path="Problem 021/Problem 021.vcxproj" Id="ca1c8166-1c0c-460d-bf0f-e15af3bbc065" />
+  <Project Path="Problem 022/Problem 022.vcxproj" Id="bed137d3-c4b8-4002-9121-ed31a5fbf96a" />
+  <Project Path="Problem 023/Problem 023.vcxproj" Id="6678f47e-a9d3-4a4d-a786-f4d7eeb57b79" />
+  <Project Path="Problem 024/Problem 024.vcxproj" Id="77a97fa5-f42c-4953-8079-494ca61d9385" />
+  <Project Path="Problem 025/Problem 025.vcxproj" Id="2e353114-bdd1-4f66-8777-ba2427586ae1" />
+  <Project Path="Problem 027/Problem 027.vcxproj" Id="b7b95220-f063-4a41-85aa-16d5b36fcee5" />
+  <Project Path="Problem 028/Problem 028.vcxproj" Id="d8260f46-8263-4e18-b329-23dfcb67754f" />
+  <Project Path="Problem 030/Problem 030.vcxproj" Id="3c7912de-76ef-4f9a-b68e-304113330f80" />
+  <Project Path="Problem 031/Problem 031.vcxproj" Id="9d3f67be-ed07-4c53-8408-c49c0d50d8fd" />
+  <Project Path="Problem 032/Problem 032.vcxproj" Id="77e36b35-3ec2-44fb-9638-7ea577379e62" />
+  <Project Path="Problem 033/Problem 033.vcxproj" Id="a87b6588-00c6-4730-8f74-5517ef8a2d8e" />
+  <Project Path="Problem 034/Problem 034.vcxproj" Id="47d9d370-eff9-4482-913f-93eb170bf194" DisplayName="Problem 034 by DeepSeek-V4.1-Flash-1214 Max" />
+  <Project Path="Problem 035/Problem 035.vcxproj" Id="ab95ffb9-c766-4a2a-8ad7-624f52e1b179" />
+  <Project Path="Problem 036/Problem 036.vcxproj" Id="a857bad6-9b1e-46aa-8a7b-52fd1f9138eb" />
+  <Project Path="Problem 037/Problem 037.vcxproj" Id="d442d584-4b48-415b-b331-00a39fe4df45" />
+  <Project Path="Problem 040/Problem 040.vcxproj" Id="0ab49f83-54e3-4d65-9b37-67171d3f2f5b" />
+  <Project Path="Problem 042/Problem 042.vcxproj" Id="cc8d0e64-1daf-455c-8c39-80684c920276" />
+  <Project Path="Problem 045/Problem 045.vcxproj" Id="afd6d3f9-ea3e-4842-8c54-bdc0ce40892f" />
+  <Project Path="Problem 048/Problem 048.vcxproj" Id="ad6b0a50-7e6d-4116-bba7-e75170829e7f" />
+  <Project Path="Problem 050/Problem 050.vcxproj" Id="d8f541cb-72f0-46b3-9494-5d702f57592d" />
+  <Project Path="Problem 052/Problem 052.vcxproj" Id="46454eb4-c695-4bb1-9526-cf89a3355df4" />
+  <Project Path="Problem 053/Problem 053.vcxproj" Id="5e91d6ca-5b8c-467f-9a80-5080b26f8ae8" />
 </Solution>
