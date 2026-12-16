@@ -7,6 +7,11 @@ int main()
 	for(int i = 1;str.length() <= 1000000;i++) {
 		str += to_string(i);
 	}
-	cout << str[0] << ' ' << str[9] << ' ' << str[99] << ' ' << str[999] << ' ' << str[9999] << ' ' << str[99999] << ' ' << str[999999];
+	int positions[7] = { 1, 10, 100, 1000, 10000, 100000, 1000000 };
+	int product = 1;
+	for (int i = 0; i < 7; i++) {
+		product *= str[positions[i] - 1] - '0';
+	}
+	cout << product;
 	return 0;
 }
