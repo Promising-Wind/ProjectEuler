@@ -27,6 +27,8 @@ The original source code and documentation in this repository are licensed under
 
 Project Euler's problem content is not covered by the MIT License and is not re-licensed here. The Project Euler-derived input data files [0022_names.txt](<Problem 022/0022_names.txt>) and [0042_words.txt](<Problem 042/0042_words.txt>) remain under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and details.
 
+The author also fully recognize the requirement from Project Euler such that only Problem 1 - 100 solutions are posted.
+
 ## Build and run
 
 Requirements: Visual Studio 2026 with the **Desktop development with C++** workload and a Windows 10/11 SDK. Projects use the MSVC v145 toolset, C++20, and x64. Release x64 builds enable OpenMP and AVX2.
