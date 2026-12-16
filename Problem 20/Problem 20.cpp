@@ -9,6 +9,6 @@ int main()
 
 		product = large_multiplication(product, to_string(i));
 	}
-	cout << digit_sum_string(product);
+	cout << digit_sum(product);
 	return 0;
 }

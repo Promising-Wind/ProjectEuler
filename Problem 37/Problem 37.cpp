@@ -4,6 +4,7 @@ using namespace std;
 int main()
 {
 	int ans = 0;
+	int found = 0;
 	int i = 10;
 	while (true) {
 		i++;
@@ -30,8 +31,13 @@ int main()
 		if (x && y) {
 			ans = ans + i;
 			cout << i << endl;
+			found++;
+			if (found == 11) {
+				break;
+			}
 			//cout << ans << endl;
 		}	
 	}
+	cout << ans << endl;
 	return 0;
 }

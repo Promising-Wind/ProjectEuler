@@ -7,6 +7,6 @@ int main()
 	for (int i = 0;i < 1000;i++){
 		sum = large_addition(sum, sum);
 	}
-	cout << digit_sum_string(sum);
+	cout << digit_sum(sum);
 	return 0;
 }
