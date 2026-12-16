@@ -20,7 +20,7 @@ int main()
 		for (int j = 1;j <= 9;j++) {
 			str = str + to_string(i * j);
 		}
-		if (is_pandigital(str)) {
+		if (is_pandigital(str, 1, 9)) {
 			ans = max(ans, stoi(str));
 		}
 	}
@@ -30,7 +30,7 @@ int main()
 		for (int j = 1;j <= 3;j++) {
 			str = str + to_string(i * j);
 		}
-		if (is_pandigital(str)) {
+		if (is_pandigital(str, 1, 9)) {
 			ans = max(ans, stoi(str));
 		}
 	}
@@ -40,7 +40,7 @@ int main()
 		for (int j = 1;j <= 2;j++) {
 			str = str + to_string(i * j);
 		}
-		if (is_pandigital(str)) {
+		if (is_pandigital(str, 1, 9)) {
 			ans = max(ans, stoi(str));
 		}
 	}

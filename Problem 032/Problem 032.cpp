@@ -8,7 +8,8 @@ int main() {
     for (int i = 1; i <= 9; i++) {
         for (int j = 1000; j <= 9999; j++) {
             int prod = i * j;
-            if (is_pandigital(i, j, prod)) {
+            string digits = to_string(i) + to_string(j) + to_string(prod);
+            if (is_pandigital(digits, 1, 9)) {
                 products.insert(prod);
             }
         }
@@ -16,7 +17,8 @@ int main() {
     for (int i = 10; i <= 99; i++) {
         for (int j = 100; j <= 999; j++) {
             int prod = i * j;
-            if (is_pandigital(i, j, prod)) {
+            string digits = to_string(i) + to_string(j) + to_string(prod);
+            if (is_pandigital(digits, 1, 9)) {
                 products.insert(prod);
             }
         }

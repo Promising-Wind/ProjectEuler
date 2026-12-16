@@ -125,24 +125,31 @@ inline int digit_sum(long long n) {
 	return digit_sum(to_string(n));
 }
 
-// True if a, b and c together use the digits 1 to 9 exactly once.
-inline bool is_pandigital(int a, int b, int c) {
-	string combined = to_string(a) + to_string(b) + to_string(c);
-	if (combined.length() != 9) {
+// Returns true if s uses every digit from start to end exactly once.
+bool is_pandigital(string s, int start, int end) {
+	int expectedCount = end - start + 1;
+	if (s.length() != expectedCount) {
 		return false;
 	}
-	int mask = 0;
-	for (int i = 0; i < 9; i++) {
-		int digit = combined[i] - '0';
-		if (digit == 0) {
-			return false;
-		}
-		if ((mask & (1 << digit)) != 0) {
-			return false;
-		}
-		mask |= (1 << digit);
+	int counts[10];
+	for (int i = 0; i < 10; i++) {
+		counts[i] = 0;
 	}
-	return mask == 1022;
+	for (int i = 0; i < s.length(); i++) {
+		char c = s[i];
+		if (c < '0' || c > '9') {
+			return false;
+		}
+		int d = c - '0';
+		if (d < start || d > end) {
+			return false;
+		}
+		counts[d] = counts[d] + 1;
+		if (counts[d] > 1) {
+			return false;
+		}
+	}
+	return true;
 }
 
 // ============================================================

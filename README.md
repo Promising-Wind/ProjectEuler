@@ -9,11 +9,11 @@ My C++ solutions to Project Euler problems, written and built with Visual Studio
 - [CPU Test](<CPU Test/CPU Test.cpp>) — optional OpenCL/OpenMP CPU benchmark, not a Project Euler problem.
 - [0022_names.txt](<Problem 022/0022_names.txt>) and [0042_words.txt](<Problem 042/0042_words.txt>) — input data used by Problems 022 and 042.
 
-There are 43 C++ source files: solutions to 42 Project Euler problems plus the optional CPU benchmark.
+There are 46 C++ source files: solutions to 45 Project Euler problems plus the optional CPU benchmark.
 
-**Problems covered:** 001–025, 027, 028, 030–037, 040, 042, 045, 048, 050, 052, and 053.
+**Problems covered:** 001–025, 027, 028, 030–042, 045, 048, 050, 052, and 053.
 
-These are exactly the 42 problems marked solved in my progress grid. Problem folders and project files use three-digit numbers (for example, `Problem 001`) so they sort in numeric order.
+Problem folders and project files use three-digit numbers (for example, `Problem 001`) so they sort in numeric order.
 
 ## Attribution
 

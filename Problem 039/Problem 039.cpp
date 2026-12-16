@@ -19,7 +19,7 @@ int main()
 			max = p[i];
 			ans = i;
 		}
-		
+
 	}
 	cout << max << " " << ans;
 	return 0;
