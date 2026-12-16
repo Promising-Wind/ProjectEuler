@@ -3,7 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CPU Test/CPU Test.vcxproj" Id="871034e3-82d2-4ff3-a742-fae539704ba4" />
   <Project Path="Problem 001/Problem 001.vcxproj" Id="01799503-4bc1-4bd8-b879-38a636e981a3" />
   <Project Path="Problem 002/Problem 002.vcxproj" Id="d0309989-119b-4967-a6e6-7d058c378f48" />
   <Project Path="Problem 003/Problem 003.vcxproj" Id="ff37cc33-5600-400f-93f0-7d3a0a845366" />
@@ -44,6 +43,7 @@
   <Project Path="Problem 040/Problem 040.vcxproj" Id="0ab49f83-54e3-4d65-9b37-67171d3f2f5b" />
   <Project Path="Problem 041/Problem 041.vcxproj" Id="889b1342-93b6-48a0-b1bf-c38d698a2687" />
   <Project Path="Problem 042/Problem 042.vcxproj" Id="cc8d0e64-1daf-455c-8c39-80684c920276" />
+  <Project Path="Problem 043/Problem 043.vcxproj" Id="7dcb248a-9177-4622-ac37-37924336b757" />
   <Project Path="Problem 045/Problem 045.vcxproj" Id="afd6d3f9-ea3e-4842-8c54-bdc0ce40892f" />
   <Project Path="Problem 048/Problem 048.vcxproj" Id="ad6b0a50-7e6d-4116-bba7-e75170829e7f" />
   <Project Path="Problem 050/Problem 050.vcxproj" Id="d8f541cb-72f0-46b3-9494-5d702f57592d" />

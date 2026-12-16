@@ -6,12 +6,13 @@ My C++ solutions to Project Euler problems, written and built with Visual Studio
 
 - [ProjectEuler.slnx](ProjectEuler.slnx) — Visual Studio solution containing all projects.
 - [euler.util.h](euler.util.h) — shared header-only helpers using `using namespace std;` and no vectors, organized into number theory, digits/palindromes, large-integer arithmetic, and base conversion.
-- [CPU Test](<CPU Test/CPU Test.cpp>) — optional OpenCL/OpenMP CPU benchmark, not a Project Euler problem.
 - [0022_names.txt](<Problem 022/0022_names.txt>) and [0042_words.txt](<Problem 042/0042_words.txt>) — input data used by Problems 022 and 042.
+- [LICENSE](LICENSE) — MIT License for the original solution code.
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) — Project Euler copyright and attribution information.
 
-There are solutions to Project Euler problems.
+There are 46 C++ source files: solutions to 46 Project Euler problems.
 
-**Problems covered:** 001–025, 027, 028, 030–042, 045, 048, 050, 052, and 053.
+**Problems covered:** 001–025, 027, 028, 030–043, 045, 048, 050, 052, and 053.
 
 Problem folders and project files use three-digit numbers (for example, `Problem 001`) so they sort in numeric order.
 
@@ -19,6 +20,12 @@ Problem folders and project files use three-digit numbers (for example, `Problem
 
 - [Problem 015 by DeepSeek-V4.1-Flash-1214 Max](<Problem 015/Problem 015.cpp>)
 - [Problem 034 by DeepSeek-V4.1-Flash-1214 Max](<Problem 034/Problem 034.cpp>)
+
+## License
+
+The original source code and documentation in this repository are licensed under the [MIT License](LICENSE).
+
+Project Euler's problem content is not covered by the MIT License and is not re-licensed here. The Project Euler-derived input data files [0022_names.txt](<Problem 022/0022_names.txt>) and [0042_words.txt](<Problem 042/0042_words.txt>) remain under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and details.
 
 ## Build and run
 
