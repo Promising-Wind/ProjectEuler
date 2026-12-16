@@ -27,7 +27,7 @@ The original source code and documentation in this repository are licensed under
 
 Project Euler's problem content is not covered by the MIT License and is not re-licensed here. The Project Euler-derived input data files [0022_names.txt](<Problem 022/0022_names.txt>) and [0042_words.txt](<Problem 042/0042_words.txt>) remain under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and details.
 
-The author also fully recognize the requirement from Project Euler such that only Problem 1 - 100 solutions are posted.
+The author also fully recognize the requirement from Project Euler such that only Problem 1-100 solutions are posted and respect the fact that people should not be denied the rich experience of discovery or the "Aha!" moment.
 
 ## Build and run
 
