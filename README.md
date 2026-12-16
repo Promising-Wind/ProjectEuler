@@ -29,6 +29,6 @@ Requirements: Visual Studio 2026 with the **Desktop development with C++** workl
 3. Select **Release** and **x64**.
 4. Choose **Build → Build Solution**, then **Debug → Start Without Debugging** (`Ctrl+F5`).
 
-Problems 022 and 042 read their input files by relative filename, so run them with their project folder as the working directory. The CPU benchmark also needs OpenCL support available to MSBuild.
+Problems 022 and 042 read their input files by relative filename, so run them with their project folder as the working directory.
 
 Generated build outputs and per-user Visual Studio settings are excluded by `.gitignore`.
