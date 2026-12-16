@@ -5,7 +5,7 @@ My C++ solutions to Project Euler problems, written and built with Visual Studio
 ## Contents
 
 - [ProjectEuler.slnx](ProjectEuler.slnx) — Visual Studio solution containing all projects.
-- [euler.util.h](euler.util.h) — shared header-only helpers using `using namespace std;` and no vectors, organized into number theory, digits/palindromes, large-integer arithmetic, and base conversion.
+- [euler.util.h](euler.util.h) — Contains some basic number theory functions: digits/palindromes, large-integer arithmetic, and base conversion. This document is required for most code to run.
 - [0022_names.txt](<Problem 022/0022_names.txt>) and [0042_words.txt](<Problem 042/0042_words.txt>) — input data used by Problems 022 and 042.
 - [LICENSE](LICENSE) — MIT License for the original solution code.
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) — Project Euler copyright and attribution information.
