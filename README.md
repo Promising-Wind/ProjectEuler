@@ -41,3 +41,5 @@ Requirements: Visual Studio 2026 with the **Desktop development with C++** workl
 Problems 022 and 042 read their input files by relative filename, so run them with their project folder as the working directory.
 
 Generated build outputs and per-user Visual Studio settings are excluded by `.gitignore`.
+
+Note that some solutions may take a while to run because the author is not an efficient programmer.
