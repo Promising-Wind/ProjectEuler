@@ -5,7 +5,7 @@ My C++ solutions to Project Euler problems, written and built with Visual Studio
 ## Contents
 
 - [ProjectEuler.slnx](ProjectEuler.slnx) — Visual Studio solution containing all projects.
-- [euler.util.h](euler.util.h) — Contains some basic number theory functions: digits/palindromes, large-integer arithmetic, and base conversion. This document is required for most code to run.
+- [euler.util.h](euler.util.h) — Contains some basic number theory functions: digits/palindromes, large-integer arithmetic, and base conversion. This document is required for most code to run. 
 - [0022_names.txt](<Problem 022/0022_names.txt>) and [0042_words.txt](<Problem 042/0042_words.txt>) — input data used by Problems 022 and 042.
 - [LICENSE](LICENSE) — MIT License for the original solution code.
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) — Project Euler copyright and attribution information.
@@ -20,6 +20,7 @@ Problem folders and project files use three-digit numbers (for example, `Problem
 
 - [Problem 015 by DeepSeek-V4.1-Flash-1214 Max](<Problem 015/Problem 015.cpp>)
 - [Problem 034 by DeepSeek-V4.1-Flash-1214 Max](<Problem 034/Problem 034.cpp>)
+- [Some functions in euler.util.h is created under the help of DeepSeek-V4.1-Flash-1214 Max for optimization](euler.util.h)
 
 ## License
 
