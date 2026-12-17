@@ -20,7 +20,7 @@ Problem folders and project files use three-digit numbers (for example, `Problem
 
 - [Problem 015 by DeepSeek-V4.1-Flash-1214 Max](<Problem 015/Problem 015.cpp>)
 - [Problem 034 by DeepSeek-V4.1-Flash-1214 Max](<Problem 034/Problem 034.cpp>)
-- [Some functions in euler.util.h is created under the help of DeepSeek-V4.1-Flash-1214 Max for optimization](euler.util.h)
+- [euler.util.h edited by DeepSeek-V4.1-Flash-1214 Max for optimization and clean up](euler.util.h)
 
 ## License
 
