@@ -18,9 +18,12 @@ Problem folders and project files use three-digit numbers (for example, `Problem
 
 ## Attribution
 
-- [Problem 015 by DeepSeek-V4.1-Flash-1214 Max](<Problem 015/Problem 015.cpp>)
-- [Problem 034 by DeepSeek-V4.1-Flash-1214 Max](<Problem 034/Problem 034.cpp>)
-- [euler.util.h edited by DeepSeek-V4.1-Flash-1214 Max for optimization and clean up](euler.util.h)
+- [Problem 015 by AI](<Problem 015/Problem 015.cpp>)
+- [Problem 034 by AI](<Problem 034/Problem 034.cpp>)
+- [euler.util.h edited by AI for optimization and clean up](euler.util.h)
+- AI is also used to check if functions are called correctly across all solutions after changes were made in euler.util.h
+
+AI model used: DeepSeek V4.1-Flash-1214. 
 
 ## License
 
