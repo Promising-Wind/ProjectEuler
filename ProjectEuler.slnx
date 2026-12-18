@@ -30,6 +30,7 @@
   <Project Path="Problem 025/Problem 025.vcxproj" Id="2e353114-bdd1-4f66-8777-ba2427586ae1" />
   <Project Path="Problem 027/Problem 027.vcxproj" Id="b7b95220-f063-4a41-85aa-16d5b36fcee5" />
   <Project Path="Problem 028/Problem 028.vcxproj" Id="d8260f46-8263-4e18-b329-23dfcb67754f" />
+  <Project Path="Problem 029/Problem 029.vcxproj" Id="0030c6b4-9613-411a-8976-3632f4b2ebea" />
   <Project Path="Problem 030/Problem 030.vcxproj" Id="3c7912de-76ef-4f9a-b68e-304113330f80" />
   <Project Path="Problem 031/Problem 031.vcxproj" Id="9d3f67be-ed07-4c53-8408-c49c0d50d8fd" />
   <Project Path="Problem 032/Problem 032.vcxproj" Id="77e36b35-3ec2-44fb-9638-7ea577379e62" />
@@ -44,9 +45,15 @@
   <Project Path="Problem 041/Problem 041.vcxproj" Id="889b1342-93b6-48a0-b1bf-c38d698a2687" />
   <Project Path="Problem 042/Problem 042.vcxproj" Id="cc8d0e64-1daf-455c-8c39-80684c920276" />
   <Project Path="Problem 043/Problem 043.vcxproj" Id="7dcb248a-9177-4622-ac37-37924336b757" />
+  <Project Path="Problem 044/Problem 044.vcxproj" Id="c414691b-4405-4df6-8b27-d0b5f9556df0" />
   <Project Path="Problem 045/Problem 045.vcxproj" Id="afd6d3f9-ea3e-4842-8c54-bdc0ce40892f" />
+  <Project Path="Problem 046/Problem 046.vcxproj" Id="337525fd-cd8e-4b53-9af3-3cad7d682650" />
+  <Project Path="Problem 047/Problem 047.vcxproj" Id="b4e05e25-de4c-4b11-971a-5e6b385187bd" />
   <Project Path="Problem 048/Problem 048.vcxproj" Id="ad6b0a50-7e6d-4116-bba7-e75170829e7f" />
+  <Project Path="Problem 049/Problem 049.vcxproj" Id="73045bb9-cedb-4e0d-a116-9c043b8ab848" />
   <Project Path="Problem 050/Problem 050.vcxproj" Id="d8f541cb-72f0-46b3-9494-5d702f57592d" />
   <Project Path="Problem 052/Problem 052.vcxproj" Id="46454eb4-c695-4bb1-9526-cf89a3355df4" />
   <Project Path="Problem 053/Problem 053.vcxproj" Id="5e91d6ca-5b8c-467f-9a80-5080b26f8ae8" />
+  <Project Path="Problem 055/Problem 055.vcxproj" Id="79c72c94-3ac2-4119-9044-9597de4cefe5" />
+  <Project Path="Problem 056/Problem 056.vcxproj" Id="033c03d6-8f50-460c-a698-10651e5c6df9" />
 </Solution>
