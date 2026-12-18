@@ -10,9 +10,9 @@ My C++ solutions to Project Euler problems, written and built with Visual Studio
 - [LICENSE](LICENSE) — MIT License for the original solution code.
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) — Project Euler copyright and attribution information.
 
-There are 46 C++ source files: solutions to 46 Project Euler problems.
+There are 46 C++ source files: solutions to 46 Project Euler problems. Note that this information may not be updated because the author is rapidly adding new solutions.
 
-**Problems covered:** 001–025, 027, 028, 030–043, 045, 048, 050, 052, and 053.
+**Problems covered:** 001–025, 027, 028, 030–043, 045, 048, 050, 052, and 053. Note that this information may not be updated because the author is rapidly adding new solutions.
 
 Problem folders and project files use three-digit numbers (for example, `Problem 001`) so they sort in numeric order.
 
