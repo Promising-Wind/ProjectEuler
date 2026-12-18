@@ -263,3 +263,31 @@ inline string large_multiplication(const string& a, const string& b) {
 	}
 	return strip_leading_zeros(result);
 }
+
+// Does power of 2 positive integers a^b in string form. Uses exponentiation by squaring and precomputes a^0, a^1, ..., a^9.
+inline string large_power(const string& a_in, const string& b_in) {
+	string a = strip_leading_zeros(keep_digits(a_in));
+	string b = strip_leading_zeros(keep_digits(b_in));
+	if (b == "0") return "1";
+	if (a == "0") return "0";
+	if (a == "1") return "1";
+	string a_pow[10];
+	a_pow[0] = "1";
+	for (int d = 1; d <= 9; d++) {//precompute a^d for d = 1, 2, ..., 9
+		a_pow[d] = large_multiplication(a_pow[d - 1], a);
+	}
+	string result = "1";
+	for (char c : b) {
+		int digit = c - '0';//get the next digit of the exponent
+		if (result != "1") {
+			string r2 = large_multiplication(result, result);
+			string r4 = large_multiplication(r2, r2);
+			string r8 = large_multiplication(r4, r4);
+			result = large_multiplication(r8, r2);  //goal here is to get result^10
+		}
+		if (digit > 0) {
+			result = large_multiplication(result, a_pow[digit]);
+		}
+	}
+	return result;
+}
